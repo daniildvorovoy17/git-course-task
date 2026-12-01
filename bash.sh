@@ -1,2 +1,3 @@
-#!/usr/bin/env bash 
-echo "Hello from bash.sh"
+#!/usr/bin/env bash
+echo "Hello from updated bash.sh"
+date 
